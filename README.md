@@ -18,13 +18,14 @@ This project transforms 144 paired backbone amide ¹H and ¹⁵N chemical-shift 
 
 ## Musical Outputs
 
-- [Western Melody](./Audio/western_melody.mp3)
-- [Indian Swara Composition](./Audio/indian_swara.mp3)
+- [Western Melody](./Audio/Calmodulin_Western_Melody.mp3)
+- [Indian Swara Composition](./Audio/Calmodulin_Indian_Swara.mp3)
 
 ## Resources
 
-- [Complete Dataset](./data/calmodulin_nmr_dataset.xlsx)
-- [Project Report](./docs/project_report.pdf)
+- [Complete Dataset](./data/Dataset_Calmodulin_NMR_Complete_Values.xlsx)
+- [Raw NMR-STAR Data](./data/bmr51289_3.str)
+- [Project Report](./docs/Kritika_230106036.pdf)
 
 ## References
 
